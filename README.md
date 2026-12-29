@@ -83,7 +83,7 @@ Days turn into nights, seasons change and it sometimes rains. Press `N` to skip 
 
 ![The hotel building menu](screenshots/build.jpg)
 
-There are [167 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
+There are [168 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
 
 **Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once from the Finances panel. Your rivals keep theirs in good shape, too.
 
@@ -99,7 +99,7 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
-Is 167 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
+Is 168 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
@@ -166,7 +166,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 ## Everything you can build
 
-167 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
+168 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
 
 <details open>
 <summary><b>Villas &amp; camping</b> (19)</summary>
@@ -240,7 +240,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 </details>
 
 <details open>
-<summary><b>Food &amp; drink</b> (21)</summary>
+<summary><b>Food &amp; drink</b> (22)</summary>
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Price | Size | Provides | Description |
 |---|---|--:|---|---|---|
@@ -260,6 +260,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/seafood.webp" width="95" alt=""> | **Seafood Restaurant** | £40,500 | 1×1 | 75 visitors a day | Caught this morning. Probably. |
 | <img src="screenshots/buildings/sushi.webp" width="95" alt=""> | **Sushi House** | £43,500 | 1×1 | 60 visitors a day | Conveyor belt and quiet reverence. |
 | <img src="screenshots/buildings/steak.webp" width="95" alt=""> | **Steakhouse** | £55,500 | 2×1 | 90 visitors a day | Comes in rare or very rare. |
+| <img src="screenshots/buildings/taverna.webp" width="95" alt=""> | **Village Taverna** | £66,000 | 2×2 | 140 visitors a day | Mezes, wine and ouzo under an old vine. Lunch tends to become dinner. |
 | <img src="screenshots/buildings/piazza.webp" width="95" alt=""> | **Piazza Café** | £78,000 | 2×2 | 230 visitors a day | Two cafés, one fountain and an argument about who was here first. |
 | <img src="screenshots/buildings/foodhall.webp" width="95" alt=""> | **Food Market Hall** | £96,000 | 2×2 | 260 visitors a day | Twenty stalls under one roof. |
 | <img src="screenshots/buildings/floatrest.webp" width="95" alt=""> | **Floating Restaurant** | £108,000 | 2×2, on water | 120 visitors a day | Dinner on the water by lantern light. |
