@@ -444,6 +444,10 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 </details>
 
+## History
+
+When I was a kid, we used to play a game called [Holiday Island](https://en.wikipedia.org/wiki/Holiday_Island_%28video_game%29). It was simple and fun, nothing complicated, more of a feel-good game. Over the decades since, I always wanted to play it again with some customizations of my own. That's how Trust Fund Island was born.
+
 ## About
 
 Ready to claim your inheritance? [Play Trust Fund Island](https://play.trustfundisland.com).
