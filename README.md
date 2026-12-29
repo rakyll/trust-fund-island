@@ -4,9 +4,9 @@ Your uncle has left you a string of deserted tropical islands and a ferry jetty,
 
 Trust Fund Island is a resort tycoon game that runs in your browser. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
 
-[![A resort island seen from above, with hotels along a sandy beach and a ring of bungalows in the lagoon](screenshots/hero.jpg)](https://trustfundisland.web.app)
+[![A resort island seen from above, with hotels along a sandy beach and a ring of bungalows in the lagoon](screenshots/hero.jpg)](https://play.trustfundisland.com)
 
-## [Play it now at trustfundisland.web.app](https://trustfundisland.web.app)
+## [Play it now at play.trustfundisland.com](https://play.trustfundisland.com)
 
 It's free, and there is nothing to install and no account to make. You need a desktop browser with WebGL 2, which any recent one has. Your games are saved in that browser, every few seconds and when you close the page.
 
@@ -445,6 +445,6 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 ## About
 
-Ready to claim your inheritance? [Play Trust Fund Island](https://trustfundisland.web.app).
+Ready to claim your inheritance? [Play Trust Fund Island](https://play.trustfundisland.com).
 
-This repository is the game's brochure: the tour and the pictures. The game itself lives at [trustfundisland.web.app](https://trustfundisland.web.app). It is built with [three.js](https://threejs.org) and other open-source libraries; see [their licences](https://trustfundisland.web.app/THIRD-PARTY-LICENSES.txt).
+This repository is the game's brochure: the tour and the pictures. The game itself lives at [play.trustfundisland.com](https://play.trustfundisland.com). It is built with [three.js](https://threejs.org) and other open-source libraries; see [their licences](https://play.trustfundisland.com/THIRD-PARTY-LICENSES.txt).
