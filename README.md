@@ -201,7 +201,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 |---|---|--:|---|---|---|
 | <img src="screenshots/buildings/hostel.webp" width="95" alt=""> | **Backpacker Hostel** | £28,500 | 1×1 | 18 beds | Bunk beds and a noticeboard of lost flip-flops. |
 | <img src="screenshots/buildings/guesthouse.webp" width="95" alt=""> | **Guesthouse** | £31,500 | 1×1 | 12 beds | Family-run, breakfast at eight sharp. |
-| <img src="screenshots/buildings/motel.webp" width="95" alt=""> | **Motel** | £43,500 | 2×1 | 20 beds | Candy-coloured doors, a kidney pool, and neon you can see from the ferry. Park right outside. |
+| <img src="screenshots/buildings/motel.webp" width="95" alt=""> | **Motel** | £43,500 | 2×1 | 20 beds | Candy-coloured doors and neon you can see from the ferry. Park right outside. |
 | <img src="screenshots/buildings/hotel.webp" width="95" alt=""> | **Promenade Hotel** | £78,000 | 1×1 | 32 beds | A seafront palace in miniature. The green dome was the owner’s idea, and so was the bill. |
 | <img src="screenshots/buildings/boutique.webp" width="95" alt=""> | **Boutique Hotel** | £96,000 | 2×1 | 18 beds | A Greek summer house that kept adding rooms. Breakfast under the vine, run by somebody's aunt. |
 | <img src="screenshots/buildings/beachhotel.webp" width="95" alt=""> | **Beach Hotel** | £138,000 | 2×2 | 52 beds | Balconies all round and a pool out front. |
