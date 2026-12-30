@@ -83,7 +83,7 @@ Days turn into nights, seasons change and it sometimes rains. Press `N` to skip 
 
 ![The hotel building menu](screenshots/build.jpg)
 
-There are [168 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
+There are [169 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
 
 **Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once from the Finances panel. Your rivals keep theirs in good shape, too.
 
@@ -99,7 +99,7 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
-Is 168 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
+Is 169 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
@@ -166,7 +166,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 ## Everything you can build
 
-168 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
+169 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
 
 <details open>
 <summary><b>Villas &amp; camping</b> (19)</summary>
@@ -196,7 +196,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 </details>
 
 <details open>
-<summary><b>Hotels</b> (19)</summary>
+<summary><b>Hotels</b> (20)</summary>
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Price | Size | Provides | Description |
 |---|---|--:|---|---|---|
@@ -208,14 +208,15 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/beachhotel.webp" width="95" alt=""> | **Beach Hotel** | £138,000 | 2×2 | 52 beds | Balconies all round and a pool out front. |
 | <img src="screenshots/buildings/ecolodge.webp" width="95" alt=""> | **Eco Resort** | £144,000 | 2×2 | 34 beds | Green roofs and solar panels. Uses very little power. |
 | <img src="screenshots/buildings/allincl.webp" width="95" alt=""> | **All-Inclusive Club** | £234,000 | 3×2 | 90 beds | Coloured wristbands. Endless buffet. |
-| <img src="screenshots/buildings/spa.webp" width="95" alt=""> | **Spa Resort** | £375,000 | 3×3 | 58 beds | Thermal pools, robes and whispering. |
+| <img src="screenshots/buildings/spa.webp" width="95" alt=""> | **Forest Spa Hotel** | £375,000 | 3×3 | 58 beds | A timber hotel among the pines, with hot springs that step down through the rocks. |
 | <img src="screenshots/buildings/palmcove.webp" width="95" alt=""> | **Palm Cove Resort** | £420,000 | 3×3 | 110 beds | Thatched roofs around a lagoon pool, a bar you can swim to and a hammock with your name on it. |
 | <img src="screenshots/buildings/grand.webp" width="95" alt=""> | **Grand Hotel** | £495,000 | 3×2 | 90 beds | A white beachfront tower with a balcony for every room. Your towel is already on the lounger. |
 | <img src="screenshots/buildings/seabreeze.webp" width="95" alt=""> | **Seabreeze Family Resort** | £525,000 | 4×3 | 140 beds | White verandas, rocking chairs and a lawn running down to the sand. The sort of place families go back to every summer. |
+| <img src="screenshots/buildings/junglehotel.webp" width="95" alt=""> | **Jungle Hotel** | £555,000 | 3×3 | 96 beds | Five floors of balconies around a waterfall, with trees growing through the middle. The birds do the wake-up calls. |
 | <img src="screenshots/buildings/oceantower.webp" width="95" alt=""> | **Ocean Tower** | £630,000 | 4×4 | 170 beds | Pastel Art Deco with rounded corners and a neon name. The pool has better curves than you. |
 | <img src="screenshots/buildings/coralterraces.webp" width="95" alt=""> | **Coral Terraces Resort** | £675,000 | 4×4 | 185 beds | Planted terraces stepping down to a lagoon pool, with a shallow end for the little ones and a slide hidden in the rocks. |
 | <img src="screenshots/buildings/casinohotel.webp" width="95" alt=""> | **Casino Resort** | £705,000 | 3×3 | 130 beds | A great cream curve above its own lake, where the fountains dance all day. No clocks inside. The house always wins. |
-| <img src="screenshots/buildings/skygarden.webp" width="95" alt=""> | **Hanging Gardens Hotel** | £900,000 | 4×4 | 200 beds | Seven glass boxes stacked by somebody in a hurry, with a small forest on every ledge. |
+| <img src="screenshots/buildings/skygarden.webp" width="95" alt=""> | **Hanging Gardens Hotel** | £900,000 | 4×4 | 200 beds | Seven glass boxes stacked off-centre, so that every one leaves a garden on the roof of the last. |
 | <img src="screenshots/buildings/atoll.webp" width="95" alt=""> | **Blue Atoll Bungalows** | £1,020,000 | 5×6, on water | 110 beds | Eleven thatched bungalows on stilts around a sandbank. Your own pool, your own ladder, your own fish. |
 | <img src="screenshots/buildings/crescent.webp" width="95" alt=""> | **Crescent Bay Resort** | £1,140,000 | 5×4 | 240 beds | A great curve of balconies around a private lagoon, with a waterfall off the ninth floor. |
 | <img src="screenshots/buildings/sail.webp" width="95" alt=""> | **The Sail** | £1,260,000 | 3×3 | 150 beds | A tall ship in glass and gold, under full sail. The tallest thing on the island after the ego that built it. |
