@@ -85,7 +85,7 @@ Days turn into nights, seasons change and it sometimes rains. Press `N` to skip 
 
 There are [167 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
 
-**Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once from the Finances panel. Your rivals keep theirs in good shape, too.
+**Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once with the paint roller button at the top right. Your rivals keep theirs in good shape, too.
 
 ### Meet your guests
 
