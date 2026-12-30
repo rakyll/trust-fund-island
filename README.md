@@ -67,7 +67,7 @@ The people who live on the island need homes, from mid-century modern houses and
 
 ![A large airport with two runways and jets at the gates](screenshots/airport.jpg)
 
-![A marina full of sailing boats and yachts beside a lighthouse](screenshots/marina.jpg)
+![A marina with sailboats along three wooden docks, a clapboard yacht club and a boardwalk](screenshots/marina.jpg)
 
 More rooms need more ways to arrive. Start with the ferry, then add a harbour, an airstrip, a cruise terminal, a yacht marina or a grand airport with two working runways.
 
@@ -413,7 +413,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/harbour.webp" width="95" alt=""> | **Harbour** | £126,000 | 2×3, on the shore | 45 arrivals a day | Proper ferries, proper crowds. |
 | <img src="screenshots/buildings/airstrip.webp" width="95" alt=""> | **Airstrip** | £156,000 | 2×5 | 40 arrivals a day | Propeller planes and a windsock. |
 | <img src="screenshots/buildings/cruise.webp" width="95" alt=""> | **Cruise Terminal** | £570,000 | 3×4, on the shore | 130 arrivals a day | Floating cities stop here. Passengers spend their day in the shops and restaurants nearby. |
-| <img src="screenshots/buildings/yachtmarina.webp" width="95" alt=""> | **Yacht Marina** | £600,000 | 6×10, on the shore | 120 arrivals a day, 450 visitors a day | A walled basin full of yachts, with a clubhouse, a lighthouse and people who own both. |
+| <img src="screenshots/buildings/yachtmarina.webp" width="95" alt=""> | **Yacht Marina** | £600,000 | 6×10, on the shore | 120 arrivals a day, 450 visitors a day | Slips for sailboats and motor yachts, a clapboard yacht club and a fish house on the boardwalk. |
 | <img src="screenshots/buildings/airport.webp" width="95" alt=""> | **International Airport** | £780,000 | 4×7 | 190 arrivals a day | Jets! Tourists by the hundred. |
 | <img src="screenshots/buildings/megaport.webp" width="95" alt=""> | **Grand Airport** | £2,100,000 | 8×12 | 620 arrivals a day | Two runways, eight gates and a duty free you can get lost in. |
 
@@ -428,7 +428,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/lifeguard.webp" width="95" alt=""> | **Lifeguard Tower** | £5,400 | 1×1, on the beach | 200 visitors a day | Watches the water. Has seen worse than krakens. |
 | <img src="screenshots/buildings/bins.webp" width="95" alt=""> | **Waste Depot** | £13,800 | 1×1 | 110 waste handling | Collects the rubbish. Smells of it, too. |
 | <img src="screenshots/buildings/generator.webp" width="95" alt=""> | **Diesel Generator** | £14,400 | 1×1 | 60 power | Cheap power. Keep it away from guests. |
-| <img src="screenshots/buildings/watertower.webp" width="95" alt=""> | **Water Tower** | £15,600 | 1×1 | 110 water | Fresh water for the neighbourhood, in a tank with waves painted on. |
+| <img src="screenshots/buildings/watertower.webp" width="95" alt=""> | **Water Tower** | £15,600 | 1×1 | 110 water | Fresh water for the neighbourhood, in a tank on tall timber legs. |
 | <img src="screenshots/buildings/info.webp" width="95" alt=""> | **Tourist Office** | £19,200 | 1×1 | 300 visitors a day | Maps, leaflets and friendly directions. |
 | <img src="screenshots/buildings/postoffice.webp" width="95" alt=""> | **Post Office** | £22,500 | 1×1 | 250 visitors a day | Parcels, pensions and a long queue. Homes nearby fill up and pay more rent. |
 | <img src="screenshots/buildings/wind.webp" width="95" alt=""> | **Wind Turbine** | £37,500 | 1×1 | 75 power | Clean power and a gentle whoosh. |
