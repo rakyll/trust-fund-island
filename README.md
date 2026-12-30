@@ -83,7 +83,7 @@ Days turn into nights, seasons change and it sometimes rains. Press `N` to skip 
 
 ![The hotel building menu](screenshots/build.jpg)
 
-There are [169 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
+There are [167 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
 
 **Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once from the Finances panel. Your rivals keep theirs in good shape, too.
 
@@ -99,7 +99,7 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
-Is 169 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
+Is 167 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
@@ -166,10 +166,10 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 ## Everything you can build
 
-169 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
+167 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
 
 <details open>
-<summary><b>Villas &amp; camping</b> (19)</summary>
+<summary><b>Villas &amp; camping</b> (18)</summary>
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Price | Size | Provides | Description |
 |---|---|--:|---|---|---|
@@ -181,7 +181,6 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/villa.webp" width="95" alt=""> | **Lagoon Villa** | £19,200 | 1×1 | 6 beds | Coral walls, a deep blue roof and a shady porch. |
 | <img src="screenshots/buildings/whitehouse.webp" width="95" alt=""> | **White Greek House** | £20,400 | 1×1 | 6 beds | Two plain white floors, blue shutters and a chair by the door. |
 | <img src="screenshots/buildings/treehouse.webp" width="95" alt=""> | **Treehouse Lodge** | £21,600 | 1×1 | 4 beds | Up in the canopy with the parrots. |
-| <img src="screenshots/buildings/caravan.webp" width="95" alt=""> | **Caravan Park** | £22,800 | 2×2 | 16 beds | Holiday homes on wheels. |
 | <img src="screenshots/buildings/overwater.webp" width="95" alt=""> | **Overwater Bungalow** | £29,400 | 1×1, on water | 4 beds | Glass floor, private ladder into the lagoon. |
 | <img src="screenshots/buildings/whitelong.webp" width="95" alt=""> | **Italian Farmhouse** | £40,500 | 2×1 | 10 beds | Honey stone, cypresses and a tower for the doves. Lunch is under the vine and lasts until dinner. |
 | <img src="screenshots/buildings/modernvilla.webp" width="95" alt=""> | **Designer Villa** | £63,000 | 2×2 | 9 beds | White cubes, glass walls and an infinity pool. |
@@ -400,7 +399,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 </details>
 
 <details open>
-<summary><b>Travel &amp; transport</b> (14)</summary>
+<summary><b>Travel &amp; transport</b> (13)</summary>
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Price | Size | Provides | Description |
 |---|---|--:|---|---|---|
@@ -410,7 +409,6 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/jetty.webp" width="95" alt=""> | **Ferry Jetty** | £19,500 | 1×2, on the shore | 13 arrivals a day | A small ferry calls every day. |
 | <img src="screenshots/buildings/petrol.webp" width="95" alt=""> | **Petrol Station** | £37,500 | 1×1 | 90 visitors a day | Fuel, snacks and air. Car rentals, taxis and buses nearby do more business. |
 | <img src="screenshots/buildings/carrental.webp" width="95" alt=""> | **Car Rental** | £40,500 | 2×1 | 90 visitors a day | Open-top jeeps by the day. |
-| <img src="screenshots/buildings/cablecar.webp" width="95" alt=""> | **Balloon Rides** | £108,000 | 2×2 | 90 visitors a day | Float over your empire at breakfast. |
 | <img src="screenshots/buildings/heliport.webp" width="95" alt=""> | **Heliport** | £114,000 | 1×1 | 14 arrivals a day | For guests who never queue. |
 | <img src="screenshots/buildings/harbour.webp" width="95" alt=""> | **Harbour** | £126,000 | 2×3, on the shore | 45 arrivals a day | Proper ferries, proper crowds. |
 | <img src="screenshots/buildings/airstrip.webp" width="95" alt=""> | **Airstrip** | £156,000 | 2×5 | 40 arrivals a day | Propeller planes and a windsock. |
