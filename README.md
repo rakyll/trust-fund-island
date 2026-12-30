@@ -189,7 +189,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/zenvilla.webp" width="95" alt=""> | **Zen Garden Villa** | £87,000 | 2×2 | 9 beds | Sweeping roofs, raked gravel and a little red bridge. |
 | <img src="screenshots/buildings/whitevilla.webp" width="95" alt=""> | **Spanish Villa** | £90,000 | 2×2 | 10 beds | California Spanish: white arches, clay tiles, a lookout tower. The palms came with the view. |
 | <img src="screenshots/buildings/sailvilla.webp" width="95" alt=""> | **Sail Villa** | £96,000 | 2×2, on the beach | 10 beds | Glass rooms on the beach under three great white sails. |
-| <img src="screenshots/buildings/estate.webp" width="95" alt=""> | **Millionaire Estate** | £174,000 | 3×3 | 16 beds | A Roman villa with frescoes, bronzes and a very long pool. Togas optional. |
+| <img src="screenshots/buildings/estate.webp" width="95" alt=""> | **Millionaire Estate** | £174,000 | 3×3 | 16 beds | A hilltop castle with twin bell towers, a temple by the pool and more marble than one family needs. |
 | <img src="screenshots/buildings/lagoonpalace.webp" width="95" alt=""> | **Lagoon Palace** | £198,000 | 3×3, on water | 18 beds | Private pavilions and a pool, all standing in the sea. |
 
 </details>
@@ -234,7 +234,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/farmhouse.webp" width="95" alt=""> | **Farmhouse** | £18,600 | 2×1 | 5 residents | White boards, a porch swing and a red barn. The nearest cow is a ferry ride away. |
 | <img src="screenshots/buildings/colonial.webp" width="95" alt=""> | **Colonial House** | £22,200 | 2×1 | 6 residents | Red brick, white columns and five windows across. Two chimneys, in this climate. |
 | <img src="screenshots/buildings/palmcondos.webp" width="95" alt=""> | **Palm Court Condos** | £31,500 | 2×1 | 10 residents | Two floors, a starburst on the wall and everybody’s car tucked underneath. |
-| <img src="screenshots/buildings/terracecondos.webp" width="95" alt=""> | **Terrace Condos** | £46,500 | 2×1 | 14 residents | Three floors stepping down to the sea, so that nobody loses the view or the tomatoes. |
+| <img src="screenshots/buildings/terraceflats.webp" width="95" alt=""> | **Terrace Condos** | £46,500 | 1×2 | 14 residents | Four floors stepping down to the sea, so that nobody loses the view or the tomatoes. |
 | <img src="screenshots/buildings/poolcondos.webp" width="95" alt=""> | **Poolside Condos** | £87,000 | 2×2 | 27 residents | Three floors around a shared pool. The residents’ committee has rules about it. |
 
 </details>
