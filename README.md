@@ -89,7 +89,7 @@ Days turn into nights, seasons change and it sometimes rains. Press `N` to skip 
 
 ![The hotel building menu](screenshots/build.jpg)
 
-There are [167 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
+There are [168 buildings](#everything-you-can-build) to choose from. Each island also needs power, water and waste handling. Those serve the whole island, but keep the noisy and smelly ones away from your guests: a red ring shows how far the trouble carries. Set your prices, borrow from the bank, pay your taxes and advertise. The Finances panel shows how many beds you have, how many are taken, and how full everything else is.
 
 **Renovations.** Hotels and houses slowly wear out. As they get shabby, people stay away and upkeep goes up. A renovation makes a place as good as new for a fraction of its price, and the longer you leave it, the more it costs. Select one and press `U`, or renovate everything that looks worn at once with the paint roller button at the top right. Your rivals keep theirs in good shape, too.
 
@@ -172,7 +172,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 
 ## Everything you can build
 
-167 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
+168 buildings, 3 kinds of tree and 9 kinds of road, path and bridge, grouped as in the game, cheapest first. Sizes are in map tiles, and trees, roads and paths are priced by the tile. Click a group’s name to fold it away.
 
 <details open>
 <summary><b>Villas &amp; camping</b> (18)</summary>
@@ -208,22 +208,22 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/hostel.webp" width="95" alt=""> | **Backpacker Hostel** | £28,500 | 1×1 | 18 beds | Bunk beds and a noticeboard of lost flip-flops. |
 | <img src="screenshots/buildings/guesthouse.webp" width="95" alt=""> | **Guesthouse** | £31,500 | 1×1 | 12 beds | Family-run, breakfast at eight sharp. |
 | <img src="screenshots/buildings/motel.webp" width="95" alt=""> | **Motel** | £43,500 | 2×1 | 20 beds | Candy-coloured doors and neon you can see from the ferry. Park right outside. |
-| <img src="screenshots/buildings/hotel.webp" width="95" alt=""> | **Promenade Hotel** | £78,000 | 1×1 | 32 beds | A seafront palace in miniature. The green dome was the owner’s idea, and so was the bill. |
+| <img src="screenshots/buildings/hotel.webp" width="95" alt=""> | **Promenade Hotel** | £78,000 | 1×1 | 32 beds | A seafront palace in miniature. The pink dome was the owner’s idea, and so was the bill. |
 | <img src="screenshots/buildings/boutique.webp" width="95" alt=""> | **Boutique Hotel** | £96,000 | 2×1 | 18 beds | A Greek summer house that kept adding rooms. Breakfast under the vine, run by somebody's aunt. |
 | <img src="screenshots/buildings/beachhotel.webp" width="95" alt=""> | **Beach Hotel** | £138,000 | 2×2 | 52 beds | Balconies all round and a pool out front. |
 | <img src="screenshots/buildings/ecolodge.webp" width="95" alt=""> | **Eco Resort** | £144,000 | 2×2 | 34 beds | Green roofs and solar panels. Uses very little power. |
-| <img src="screenshots/buildings/allincl.webp" width="95" alt=""> | **The Coronet** | £234,000 | 3×2 | 90 beds | White verandas and a ballroom under a great red cone. Everything is included, even the wristband. |
+| <img src="screenshots/buildings/allincl.webp" width="95" alt=""> | **The Coronet** | £234,000 | 3×2 | 90 beds | White verandas and a ballroom under a great red cone. Dinner is at eight, and the piano is in tune. |
 | <img src="screenshots/buildings/spa.webp" width="95" alt=""> | **Forest Spa Hotel** | £375,000 | 3×3 | 58 beds | A timber hotel among the pines, with hot springs that step down through the rocks. |
 | <img src="screenshots/buildings/palmcove.webp" width="95" alt=""> | **Palm Cove Resort** | £420,000 | 3×3 | 110 beds | Thatched roofs around a lagoon pool, a bar you can swim to and a hammock with your name on it. |
 | <img src="screenshots/buildings/grand.webp" width="95" alt=""> | **Grand Hotel** | £495,000 | 3×2 | 90 beds | A white beachfront tower with a balcony for every room. Your towel is already on the lounger. |
 | <img src="screenshots/buildings/seabreeze.webp" width="95" alt=""> | **Seabreeze Family Resort** | £525,000 | 4×3 | 140 beds | White verandas, rocking chairs and a lawn running down to the sand. The sort of place families go back to every summer. |
 | <img src="screenshots/buildings/junglehotel.webp" width="95" alt=""> | **Jungle Hotel** | £555,000 | 3×3 | 96 beds | Five floors of balconies around a waterfall, with trees growing through the middle. The birds do the wake-up calls. |
 | <img src="screenshots/buildings/oceantower.webp" width="95" alt=""> | **Ocean Tower** | £630,000 | 4×4 | 170 beds | Pastel Art Deco with rounded corners and a neon name. The pool has better curves than you. |
-| <img src="screenshots/buildings/coralterraces.webp" width="95" alt=""> | **Coral Terraces Resort** | £675,000 | 4×4 | 185 beds | Planted terraces stepping down to a lagoon pool, with a shallow end for the little ones and a slide hidden in the rocks. |
 | <img src="screenshots/buildings/casinohotel.webp" width="95" alt=""> | **Casino Resort** | £705,000 | 3×3 | 130 beds | A great cream curve above its own lake, where the fountains dance all day. No clocks inside. The house always wins. |
-| <img src="screenshots/buildings/skygarden.webp" width="95" alt=""> | **Hanging Gardens Hotel** | £900,000 | 4×4 | 200 beds | Seven glass boxes stacked off-centre, so that every one leaves a garden on the roof of the last. |
+| <img src="screenshots/buildings/skygarden.webp" width="95" alt=""> | **Hanging Gardens Hotel** | £900,000 | 4×4 | 200 beds | Glass wings above terraces that curve like rice fields, with a grove of palms on every fourth floor. |
 | <img src="screenshots/buildings/atoll.webp" width="95" alt=""> | **Blue Atoll Bungalows** | £1,020,000 | 5×6, on water | 110 beds | Eleven thatched bungalows on stilts around a sandbank. Your own pool, your own ladder, your own fish. |
 | <img src="screenshots/buildings/sail.webp" width="95" alt=""> | **The Sail** | £1,260,000 | 3×3 | 150 beds | A tall ship in glass and gold, under full sail. The tallest thing on the island after the ego that built it. |
+| <img src="screenshots/buildings/coralterraces.webp" width="95" alt=""> | **The Siren** | £1,500,000 | 4×4 | 185 beds | Old red and ochre houses above terraces of lemon trees, going down step by step to a tiled pool and the sea. |
 | <img src="screenshots/buildings/hibiscus.webp" width="95" alt=""> | **The Hills** | £2,300,000 | 6×5 | 150 beds | Pink walls, green stripes and a red carpet. There are no hills. Nobody has complained. |
 
 </details>
@@ -426,7 +426,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 </details>
 
 <details open>
-<summary><b>Utilities &amp; services</b> (16)</summary>
+<summary><b>Utilities &amp; services</b> (17)</summary>
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Price | Size | Provides | Description |
 |---|---|--:|---|---|---|
@@ -446,6 +446,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/desal.webp" width="95" alt=""> | **Desalination Plant** | £138,000 | 2×2 | 850 water | Turns the sea into showers. |
 | <img src="screenshots/buildings/powerplant.webp" width="95" alt=""> | **Power Station** | £255,000 | 3×3 | 900 power | Huge output from a handsome brick turbine hall. Still not somewhere to put a beach towel. |
 | <img src="screenshots/buildings/geothermal.webp" width="95" alt=""> | **Geothermal Plant** | £294,000 | 2×2 | 600 power | The volcano pays its way. |
+| <img src="screenshots/buildings/fusion.webp" width="95" alt=""> | **Fusion Plant** | £1,080,000 | 2×2 | 4,000 power | A small star in a glass garden. Clean, quiet and only thirty years late. |
 
 </details>
 
