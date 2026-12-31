@@ -2,7 +2,7 @@
 
 Your uncle has left you a string of deserted tropical islands and a ferry jetty, you are broke and you need to make a living out of them.
 
-Trust Fund Island is a resort tycoon game for your computer. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
+Trust Fund Island is a resort tycoon game. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
 
 <p align="center"><a href="https://trustfundisland.com"><img src="screenshots/website.webp" width="838" alt="Visit trustfundisland.com"></a></p>
 
@@ -105,7 +105,7 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
-Is 168 not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
+Is 168 buildings not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
