@@ -11,7 +11,7 @@ Trust Fund Island is a resort tycoon game for your computer. Lay roads, build pl
 ## Play it now
 
 ```
-npx trust-fund-island
+npx trust-fund-island@latest
 ```
 
 It's free, and there is no account to make. The game opens in a window of its own. You need [Node.js](https://nodejs.org) 22.12 or newer, and the first start downloads about 100 MB. Your games are saved on your computer, every few seconds and when you close the window.
@@ -456,6 +456,6 @@ When I was a kid, we used to play a game called [Holiday Island](https://en.wiki
 
 ## About
 
-Ready to claim your inheritance? Run `npx trust-fund-island`.
+Ready to claim your inheritance? Run `npx trust-fund-island@latest`.
 
 This repository is the game's brochure: the tour and the pictures. The game itself is [on npm](https://www.npmjs.com/package/trust-fund-island). It is built with [three.js](https://threejs.org) and other open-source libraries; their licences come with the game.
