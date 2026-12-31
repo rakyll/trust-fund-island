@@ -4,7 +4,7 @@ Your uncle has left you a string of deserted tropical islands and a ferry jetty,
 
 Trust Fund Island is a resort tycoon game for your computer. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
 
-## [trustfundisland.com](https://trustfundisland.com)
+<p align="center"><a href="https://trustfundisland.com"><img src="screenshots/website.png" height="72" alt="trustfundisland.com"></a></p>
 
 [![A resort island seen from above, with hotels along a sandy beach and a ring of bungalows in the lagoon](screenshots/hero.jpg)](https://trustfundisland.com)
 
