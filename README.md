@@ -212,7 +212,7 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/boutique.webp" width="95" alt=""> | **Boutique Hotel** | £96,000 | 2×1 | 18 beds | A Greek summer house that kept adding rooms. Breakfast under the vine, run by somebody's aunt. |
 | <img src="screenshots/buildings/beachhotel.webp" width="95" alt=""> | **Beach Hotel** | £138,000 | 2×2 | 52 beds | Balconies all round and a pool out front. |
 | <img src="screenshots/buildings/ecolodge.webp" width="95" alt=""> | **Eco Resort** | £144,000 | 2×2 | 34 beds | Green roofs and solar panels. Uses very little power. |
-| <img src="screenshots/buildings/allincl.webp" width="95" alt=""> | **All-Inclusive Club** | £234,000 | 3×2 | 90 beds | Coloured wristbands. Endless buffet. |
+| <img src="screenshots/buildings/allincl.webp" width="95" alt=""> | **The Coronet** | £234,000 | 3×2 | 90 beds | White verandas and a ballroom under a great red cone. Everything is included, even the wristband. |
 | <img src="screenshots/buildings/spa.webp" width="95" alt=""> | **Forest Spa Hotel** | £375,000 | 3×3 | 58 beds | A timber hotel among the pines, with hot springs that step down through the rocks. |
 | <img src="screenshots/buildings/palmcove.webp" width="95" alt=""> | **Palm Cove Resort** | £420,000 | 3×3 | 110 beds | Thatched roofs around a lagoon pool, a bar you can swim to and a hammock with your name on it. |
 | <img src="screenshots/buildings/grand.webp" width="95" alt=""> | **Grand Hotel** | £495,000 | 3×2 | 90 beds | A white beachfront tower with a balcony for every room. Your towel is already on the lounger. |
@@ -223,8 +223,8 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | <img src="screenshots/buildings/casinohotel.webp" width="95" alt=""> | **Casino Resort** | £705,000 | 3×3 | 130 beds | A great cream curve above its own lake, where the fountains dance all day. No clocks inside. The house always wins. |
 | <img src="screenshots/buildings/skygarden.webp" width="95" alt=""> | **Hanging Gardens Hotel** | £900,000 | 4×4 | 200 beds | Seven glass boxes stacked off-centre, so that every one leaves a garden on the roof of the last. |
 | <img src="screenshots/buildings/atoll.webp" width="95" alt=""> | **Blue Atoll Bungalows** | £1,020,000 | 5×6, on water | 110 beds | Eleven thatched bungalows on stilts around a sandbank. Your own pool, your own ladder, your own fish. |
-| <img src="screenshots/buildings/crescent.webp" width="95" alt=""> | **Crescent Bay Resort** | £1,140,000 | 5×4 | 240 beds | A great curve of balconies around a private lagoon, with a waterfall off the eighth floor. |
 | <img src="screenshots/buildings/sail.webp" width="95" alt=""> | **The Sail** | £1,260,000 | 3×3 | 150 beds | A tall ship in glass and gold, under full sail. The tallest thing on the island after the ego that built it. |
+| <img src="screenshots/buildings/hibiscus.webp" width="95" alt=""> | **The Hills** | £2,300,000 | 6×5 | 150 beds | Pink walls, green stripes and a red carpet. There are no hills. Nobody has complained. |
 
 </details>
 
