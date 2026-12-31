@@ -122,7 +122,7 @@ You need your own API key for the models you want to use:
 - **Google models** (Gemini 4 Neon and Gemini 4 Helium): a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey). Helium is the cheaper of the two and has a free allowance; Neon needs an account with billing switched on.
 - **Anthropic models** (Opus 5.6, Sonnet 5.6 and Haiku 5.5): an Anthropic API key from the [Anthropic Console](https://platform.claude.com/settings/keys). Opus is the best of the three and Haiku the cheapest.
 
-One key is enough. Pick a model from the list in the workshop, press **Key** and paste it in. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. A key is forgotten when you close the game, unless you ask the game to remember it. The rest of the game needs no key and no account.
+One key is enough. Pick a model from the list in the workshop, press **Key** and paste it in. Or set `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) or `ANTHROPIC_API_KEY` in your terminal before you start the game, and it uses that. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. A key is forgotten when you close the game, unless you ask the game to remember it. The rest of the game needs no key and no account.
 
 ### Mind the neighbours
 
