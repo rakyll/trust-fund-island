@@ -2,13 +2,17 @@
 
 Your uncle has left you a string of deserted tropical islands and a ferry jetty, you are broke and you need to make a living out of them.
 
-Trust Fund Island is a resort tycoon game that runs in your browser. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
+Trust Fund Island is a resort tycoon game for your computer. Lay roads, build places to stay and things to do, keep the lights on, and outwit the companies building along the shore. If nothing in the catalogue is grand enough, [design your own building](#design-your-own).
 
-[![A resort island seen from above, with hotels along a sandy beach and a ring of bungalows in the lagoon](screenshots/hero.jpg)](https://play.trustfundisland.com)
+[![A resort island seen from above, with hotels along a sandy beach and a ring of bungalows in the lagoon](screenshots/hero.jpg)](https://www.npmjs.com/package/trust-fund-island)
 
-## [Play it now at play.trustfundisland.com](https://play.trustfundisland.com)
+## Play it now
 
-It's free, and there is nothing to install and no account to make. You need a desktop browser with WebGL 2, which any recent one has. Your games are saved in that browser, every few seconds and when you close the page.
+```
+npx trust-fund-island
+```
+
+It's free, and there is no account to make. The game opens in a window of its own. You need [Node.js](https://nodejs.org) 22.12 or newer, and the first start downloads about 100 MB. Your games are saved on your computer, every few seconds and when you close the window.
 
 ## A tour of the island
 
@@ -103,7 +107,7 @@ Is 167 not enough? Describe a building in your own words, and an AI model from G
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
-3. Write your prompt and press `Enter`. The building goes up on its plot piece by piece. Drag to walk around it and scroll to get closer. No need to wait: press **Draw in the background** and the island carries on, with a note on screen that shows how far it is. Press **Open** on it to go back and watch. With a Google model, refreshing the page is fine too: the drawing carries on. With an Anthropic model, keep the page open until it is done. You can work on one design at a time.
+3. Write your prompt and press `Enter`. The building goes up on its plot piece by piece. Drag to walk around it and scroll to get closer. No need to wait: press **Draw in the background** and the island carries on, with a note on screen that shows how far it is. Press **Open** on it to go back and watch. Keep the game open until it is done. You can work on one design at a time.
 4. Play with it. Each design comes with ideas for what to change next, made for that building: click one or write your own. Ask for a taller tower or a bigger pool, edit an earlier prompt, go back to an older version, or switch to another model and compare. After a change, the model turns to show you what's new.
 5. Press **Build it** and find it a place on the island.
 
@@ -111,14 +115,14 @@ Is 167 not enough? Describe a building in your own words, and an AI model from G
 
 ![The Afterglow in the design workshop: a tall black hotel tower with pink edges, a rooftop sky bar and a pool facing the sea](screenshots/design-the-afterglow.jpg)
 
-Each building has one place under My designs in that browser, ready for any game: the version you leave on show. Change a design and every building you have made from it changes too, at no cost. Saved games carry the designs they use.
+Each building has one place under My designs on your computer, ready for any game: the version you leave on show. Change a design and every building you have made from it changes too, at no cost. Saved games carry the designs they use.
 
 You need your own API key for the models you want to use:
 
 - **Google models** (Gemini 4 Neon and Gemini 4 Helium): a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey). Helium is the cheaper of the two and has a free allowance; Neon needs an account with billing switched on.
 - **Anthropic models** (Opus 5.6, Sonnet 5.6 and Haiku 5.5): an Anthropic API key from the [Anthropic Console](https://platform.claude.com/settings/keys). Opus is the best of the three and Haiku the cheapest.
 
-One key is enough. Pick a model from the list in the workshop, press **Key** and paste it in. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. A key is forgotten when you close the page, unless you ask the game to remember it. The rest of the game needs no key and no account.
+One key is enough. Pick a model from the list in the workshop, press **Key** and paste it in. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. A key is forgotten when you close the game, unless you ask the game to remember it. The rest of the game needs no key and no account.
 
 ### Mind the neighbours
 
@@ -449,6 +453,6 @@ When I was a kid, we used to play a game called [Holiday Island](https://en.wiki
 
 ## About
 
-Ready to claim your inheritance? [Play Trust Fund Island](https://play.trustfundisland.com).
+Ready to claim your inheritance? Run `npx trust-fund-island`.
 
-This repository is the game's brochure: the tour and the pictures. The game itself lives at [play.trustfundisland.com](https://play.trustfundisland.com). It is built with [three.js](https://threejs.org) and other open-source libraries; see [their licences](https://play.trustfundisland.com/THIRD-PARTY-LICENSES.txt).
+This repository is the game's brochure: the tour and the pictures. The game itself is [on npm](https://www.npmjs.com/package/trust-fund-island). It is built with [three.js](https://threejs.org) and other open-source libraries; their licences come with the game.
