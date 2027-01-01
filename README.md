@@ -31,7 +31,7 @@ It's free, and there is no account to make. The game opens in a window of its ow
 
 ![Resort hotels with pools behind a beach club and a boardwalk](screenshots/seafront.jpg)
 
-Tourists arrive by ferry, so begin with a road from the jetty and a few cheap rooms. Work your way up from tent pitches and beach huts to grand resorts, all facing the sea. The Casino Resort puts on a fountain show in its own lake, all day long. Dot the sand with umbrellas and loungers, and guests will lie down on them.
+Tourists arrive by ferry, so begin with a road from the jetty and a few cheap rooms. Work your way up from tent pitches and beach huts to grand resorts, all facing the sea. Dot the sand with umbrellas and loungers, and guests will lie down on them.
 
 ### Watch it go up
 
@@ -85,6 +85,10 @@ More rooms need more ways to arrive. Start with the ferry, then add a harbour, a
 
 Days turn into nights, seasons change and it sometimes rains. Press `N` to skip to the evening.
 
+![The Casino Resort after dark, with its lake lit from below and a fountain as tall as the roof](screenshots/fountains.jpg)
+
+The Casino Resort's fountains dance in their own lake, day and night. The jets sway, chase each other along the front and then all go up at once.
+
 ### Run the business
 
 ![The hotel building menu](screenshots/build.jpg)
@@ -105,7 +109,7 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
-Is 168 buildings not enough? Describe a building in your own words, and an AI model from Google or Anthropic draws it for you.
+Is 168 buildings not enough? Describe a building in your own words, and an AI model from Google, Anthropic or OpenAI draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
 2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
@@ -117,20 +121,23 @@ Is 168 buildings not enough? Describe a building in your own words, and an AI mo
 
 ![The Afterglow in the design workshop: a tall black hotel tower with pink edges, a rooftop sky bar and a pool facing the sea](screenshots/design-the-afterglow.jpg)
 
-Each building has one place under My designs on your computer, ready for any game: the version you leave on show. Change a design and every building you have made from it changes too, at no cost. Saved games carry the designs they use.
+Each building has one place under My designs on your computer, ready for any game: the version you leave on show. Change a design and every building you have made from it changes too, at no cost. Saved games carry the designs they use. To share your designs or move them to another computer, press **Export** under My designs for a file, and **Import** to open one.
 
 You need your own API key for the models you want to use:
 
 - **Google models** (Gemini 4 Neon and Gemini 4 Helium): a Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey). Helium is the cheaper of the two and has a free allowance; Neon needs an account with billing switched on.
 - **Anthropic models** (Opus 5.6, Sonnet 5.6 and Haiku 5.5): an Anthropic API key from the [Anthropic Console](https://platform.claude.com/settings/keys). Opus is the best of the three and Haiku the cheapest.
+- **OpenAI models** (GPT-6.3 Astra, GPT-6.2 Sol and GPT-6 Luna): an OpenAI API key from the [OpenAI Platform](https://platform.openai.com/api-keys). Astra is the best of the three and Luna the cheapest.
 
-One key is enough. Pick a model from the list in the workshop, press **Key** and paste it in. Or set `GEMINI_API_KEY` (or `GOOGLE_API_KEY`) or `ANTHROPIC_API_KEY` in your terminal before you start the game, and it uses that. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. A key is forgotten when you close the game, unless you ask the game to remember it. The rest of the game needs no key and no account.
+One key is enough. Set `GEMINI_API_KEY` (or `GOOGLE_API_KEY`), `ANTHROPIC_API_KEY` or `OPENAI_API_KEY` in your terminal before you start the game, then pick a model from the list in the workshop. The company whose model you use may bill you for each drawing. Your key and your prompt go straight to that company and nowhere else. The game never stores it. The rest of the game needs no key and no account.
 
 ### Mind the neighbours
 
-![The rivals panel, with market shares and dirty tricks](screenshots/rivals.jpg)
+![The rivals panel, with market shares and the AI model that runs each company](screenshots/rivals.jpg)
 
 Up to three rival companies build on the same island, and they don't always play fair. Neither do you have to: there are stink bombs, vicious rumours, a clockwork kraken and Madame Mongoose, who makes one building vanish and never explains the trick. Getting caught means a fine.
+
+**Rivals with a mind of their own.** Each rival can be run by an AI model instead of the game, and each by a different one: choose them when you start an endless game, or later in the Rivals panel. A model draws up a plan for years ahead, with the sites, the kind of town and what to build, and its company builds to that plan. That takes only a few requests in a game, on the same API keys as your [own designs](#design-your-own), and the company whose model you choose may bill you for each.
 
 ### Mind the weather, too
 
