@@ -107,15 +107,17 @@ Not everybody is having a good time. Click the number of guests at the top of th
 
 ### Design your own
 
-![The design workshop, with the prompt on the left and Pinecone Bunkhouse on the right: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
+![The design workshop, with the prompt on the left and Château Brisevelours on the right: a little French château with two blue turrets, and a pool on a black and white terrace facing the sea](screenshots/design-chateau-brisevelours.jpg)
 
 Is 168 buildings not enough? Describe a building in your own words, and an AI model from Google, Anthropic or OpenAI draws it for you.
 
 1. Open **My designs**, the last button in the build menu, and choose **Design a building**.
-2. Say what it is: a villa, a hotel, a home, a restaurant, a shop or an attraction. Then pick one of the game's own buildings. Yours takes its size, price and capacity from that one, so there are no free palaces.
+2. Under **Based on**, pick what it is (a villa, a hotel, a home, a restaurant, a shop or an attraction) and which of the game's own buildings to start from. Yours takes its size, price and capacity from that one, so there are no free palaces.
 3. Write your prompt and press `Enter`. The building goes up on its plot piece by piece. Drag to walk around it and scroll to get closer. No need to wait: press **Draw in the background** and the island carries on, with a note on screen that shows how far it is. Press **Open** on it to go back and watch. Keep the game open until it is done. You can work on one design at a time.
 4. Play with it. Each design comes with ideas for what to change next, made for that building: click one or write your own. Ask for a taller tower or a bigger pool, edit an earlier prompt, go back to an older version, or switch to another model and compare. After a change, the model turns to show you what's new.
 5. Press **Build it** and find it a place on the island.
+
+![Pinecone Bunkhouse in the design workshop: a timber lodge with a green roof, a deep porch, a balcony and a plunge pool facing the sea](screenshots/workshop.jpg)
 
 ![Verbena Thermal Spa in the design workshop: a cream rotunda with a green dome, a rooftop tea pavilion and palm-shaded mineral pools facing the sea](screenshots/design-verbena-thermal-spa.jpg)
 
@@ -137,7 +139,7 @@ One key is enough. Set `GEMINI_API_KEY` (or `GOOGLE_API_KEY`), `ANTHROPIC_API_KE
 
 Up to three rival companies build on the same island, and they don't always play fair. Neither do you have to: there are stink bombs, vicious rumours, a clockwork kraken and Madame Mongoose, who makes one building vanish and never explains the trick. Getting caught means a fine.
 
-**Rivals with a mind of their own.** Each rival can be run by an AI model instead of the game, and each by a different one: choose them when you start an endless game, or later in the Rivals panel. A model draws up a plan for years ahead, with the sites, the kind of town and what to build, and its company builds to that plan. That takes only a few requests in a game, on the same API keys as your [own designs](#design-your-own), and the company whose model you choose may bill you for each.
+**Rivals with a mind of their own.** Each rival can be run by an AI model instead of the game, and each by a different one: choose them when you start an endless game, or later in the Rivals panel. A model draws up a plan for years ahead, with the sites, the kind of town and what to build, and its company builds to that plan. That takes only a few requests in a game, on the same API keys as your [own designs](#design-your-own), and the company whose model you choose may bill you for each. The Rivals panel counts them: **AI calls** shows how often each rival has asked its model, and how many drawings you have asked for yourself.
 
 ### Mind the weather, too
 
@@ -165,6 +167,8 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | Right-drag, or `Q` / `E` | Rotate the map |
 | Scroll | Zoom |
 | `R` | Rotate a building |
+| Hold `Shift` | Keep a big building in hand after placing it, to build another |
+| `C` | Copy: click a building, road or tree to build another one like it |
 | Tap `D` | Bulldozer |
 | `U` | Renovate the selected hotel or house |
 | `Ctrl+Z` or `Cmd+Z` | Undo |
@@ -176,6 +180,8 @@ While your company is small, nature leaves it mostly alone. Once it is worth £5
 | `Esc` | Put the tool away and close panels |
 | `Shift+M` | A phone call to your uncle's other bank: £1,000,000 |
 | `Shift+X` | A natural disaster on demand, a different one each time |
+
+The `?` button at the top right explains how to run an island, and says which version of the game you have.
 
 ## Everything you can build
 
